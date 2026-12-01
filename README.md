@@ -18,7 +18,6 @@
 - 🛠️ Build full-stack web apps: React / Next.js front-ends, Node.js & Express APIs, MongoDB / SQL
 - 🔗 Explored Web3 with a **healthcare management dApp**
 - 🌱 Currently learning: system design, cloud deployment, AI automation
-- 💼 **Open to work** — internship / junior developer roles (on-site · hybrid, HCMC)
 
 ---
 

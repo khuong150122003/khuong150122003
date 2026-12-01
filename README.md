@@ -54,7 +54,7 @@
 | [**Healthcare Management dApp**](https://github.com/khuong150122003/Heallthcare-managment-dapp) | Decentralized patient-record management on blockchain | Solidity · JS · CSS |
 | [**Enterprise Web**](https://github.com/khuong150122003/Enterprise-Web) | Team enterprise system — [FE](https://github.com/khuong150122003/Enterpriseweb-FE-main) + [Auth BE](https://github.com/khuong150122003/Enterpriseweb-BE-auth-login) | React · Node.js |
 | [**Cutrace Inspect**](https://github.com/khuong150122003/Cutrace-inspect) | Inspection / tracing tool | Python |
-| [**Web Shop Stationery**](https://github.com/khuong150122003/webshopstationery) | E-commerce storefront | TypeScript |
+| [**Classical vs Learned Arm**](https://github.com/khuong150122003/classical-vs-learned-arm) | Robot arm control: Jacobian feedback vs behavioral cloning (LeRobot, SO-101) | Python |
 | [**SpiritUp**](https://github.com/khuong150122003/spiritup) | Web app | JavaScript |
 
 ---

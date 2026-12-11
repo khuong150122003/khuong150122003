@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Harry+Tran+%F0%9F%91%8B;Full-Stack+Developer;JavaScript+%7C+TypeScript+%7C+Python;Open+to+Junior+%2F+Intern+roles" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Harry+Tran+%F0%9F%91%8B;Full-Stack+Developer;JavaScript+%7C+TypeScript+%7C+Python;Open+to+Middle+%2F+Junior+roles" alt="Typing SVG" />
 
 **Full-Stack Developer · University of Greenwich (Vietnam) · Ho Chi Minh City**
 
